@@ -27,6 +27,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: 'maven'
+          cache-dependency-path: taskmanagerbackend/pom.xml
 
       - name: Run tests and build
         run: mvn -B clean verify
